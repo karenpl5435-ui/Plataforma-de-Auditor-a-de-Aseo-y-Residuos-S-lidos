@@ -1,0 +1,6 @@
+{
+  "name": "CleanAudit",
+  "description": "Plataforma de gestión de áreas, medidas en m², requerimientos técnicos de limpieza y control fotográfico estándar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

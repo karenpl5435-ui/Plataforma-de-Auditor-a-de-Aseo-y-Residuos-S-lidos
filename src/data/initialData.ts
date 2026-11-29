@@ -1,0 +1,6 @@
+export {
+  COMMON_CATEGORIES,
+  DEFAULT_AUDITS,
+  DEFAULT_ENVIRONMENTS,
+  DEFAULT_FLOORS,
+} from './cesgeData';
